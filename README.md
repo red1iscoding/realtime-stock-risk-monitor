@@ -2,7 +2,7 @@
 
 An end-to-end data engineering and machine learning pipeline that ingests live market data, computes technical indicators, trains a volatility-spike classifier, and visualizes risk in a real-time dashboard — fully orchestrated and self-running.
 
-![Dashboard Screenshot](docs/dashboard.png)
+<img width="1825" height="966" alt="image" src="https://github.com/user-attachments/assets/d7041ca6-d902-4400-a9d2-f9535053ac3b" />
 
 ## Overview
 
