@@ -1,0 +1,26 @@
+# Environment & secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Airflow
+logs/
+*.log
+airflow.db
+airflow-webserver.pid
+
+# Data
+data/*.csv
+data/*.parquet
+
+# Build artifacts
+build_log*.txt
+
+# OS
+.DS_Store
+Thumbs.db

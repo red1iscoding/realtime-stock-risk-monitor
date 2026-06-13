@@ -1,0 +1,9 @@
+﻿yfinance>=0.2.54
+pandas
+pandas-ta==0.4.67b0
+psycopg2-binary==2.9.9
+lightgbm==4.3.0
+scikit-learn==1.5.0
+python-dotenv==1.0.1
+requests==2.32.2
+sqlalchemy<2.0
